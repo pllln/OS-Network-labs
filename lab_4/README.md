@@ -103,7 +103,7 @@ sudo chmod +x /usr/local/bin/disk_monitor.sh
 
 Скрипт добавлен в cron (каждые 5 минут) и проверен:
 
-![cron](cron.png)
+![cron](crontab.png)
 
 Проверка запуска по cron и логов:
 
